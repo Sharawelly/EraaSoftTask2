@@ -18,7 +18,7 @@ while (!exit)
         case 'p':
             int listSize = listOfNumber.Count;
             if (listSize > 0)
-            {
+            {   
                 Console.Write("[ ");
                 for (int i = 0; i < listSize; i++)
                 {
@@ -97,6 +97,10 @@ while (!exit)
 
         case 'q':
             exit = true;
+            break;
+
+        default:
+            Console.WriteLine("Invalid option! please try again");
             break;
 
 
